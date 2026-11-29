@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boid3D | Steven Grenier</title>
+<meta name="description" content="2 000 lucioles qui volent en nuée, puis se mettent en formation.">
+<meta property="og:title" content="Boid3D | Steven Grenier">
+<meta property="og:description" content="2 000 lucioles qui volent en nuée, puis se mettent en formation.">
+<meta property="og:image" content="https://skymind974.github.io/SkyFolio/media/boids.webp">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://skymind974.github.io/SkyFolio/projets/boid3d.html">
+<link rel="alternate" hreflang="fr" href="https://skymind974.github.io/SkyFolio/projets/boid3d.html">
+<link rel="alternate" hreflang="en" href="https://skymind974.github.io/SkyFolio/projects/boid3d.html">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<a class="mark" href="../index_fr.html">Steven Grenier</a>
+<div class="dock">
+  <a class="switch lang-fr" href="../projects/boid3d.html" hreflang="en" lang="en" aria-label="Switch to English" title="Switch to English">
+      <span class="knob"></span>
+      <span><img src="../media/flag-fr.png" alt="" width="24" height="16"></span>
+      <span><img src="../media/flag-en.png" alt="" width="24" height="16"></span>
+    </a>
+  <a class="menu-open" href="#contact" role="button" aria-controls="menu">Menu<span class="burger" aria-hidden="true"></span></a>
+</div>
+<dialog id="menu" aria-label="Navigation du site">
+  <button type="button" class="menu-close">Fermer<span aria-hidden="true"> ✕</span></button>
+  <nav aria-label="Navigation du site"><ul class="menu-links"><li style="--i:0"><a href="../index_fr.html">Accueil</a></li><li style="--i:1"><a href="../index_fr.html#projects">Projets</a></li><li style="--i:2"><a href="../stage_fr.html">Parcours</a></li><li style="--i:3"><a href="../index_fr.html#about">À propos</a></li><li style="--i:4"><a href="#contact">Contact</a></li></ul></nav>
+  <div class="menu-side">
+    <button type="button" class="theme" aria-pressed="false">Mode sombre<span class="lever" aria-hidden="true"></span></button>
+    <a href="mailto:stevengrenier97410@gmail.com">stevengrenier97410@gmail.com</a>
+    <a class="link" href="https://github.com/SkyMind974" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    <a class="link" href="https://www.linkedin.com/in/steven-grenier-3a8963227/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+  </div>
+</dialog>
+<main id="main">
+<article style="--c:#1b1440">
+<header class="head">
+  <p class="crumb"><a href="../index_fr.html#projects">← Tous les projets</a><span aria-hidden="true">/</span><a href="../index_fr.html#ia">IA et simulation</a></p>
+  <h1>Boid3D</h1>
+  <p class="lead">2 000 lucioles qui volent en nuée, puis se mettent en formation.</p>
+  <p class="stack"><strong>Décembre 2025</strong> · Godot · GDScript · Simulation</p>
+  <p class="actions"><a class="btn" href="https://github.com/SkyMind974/Boid3D" target="_blank" rel="noopener">Code (GitHub) <span aria-hidden="true">↗</span></a></p>
+</header>
+<div class="media"><figure class="video wide"><a class="yt wide" href="https://youtu.be/N2tdTi9fh-o" target="_blank" rel="noopener" data-id="N2tdTi9fh-o" data-title="Boid3D">
+  <img src="../media/boids.webp" alt="" loading="lazy" decoding="async">
+  <span class="play"><span aria-hidden="true">▶ </span>Lire la vidéo<span class="sr">: Boid3D</span></span>
+</a><figcaption>Vidéo publiée le <time datetime="2025-12-30">30 décembre 2025</time></figcaption></figure></div>
+<div class="layout">
+  <div class="story"><section class="chapter"><h2>Le principe</h2><p>Chaque individu suit des règles simples, et un comportement de groupe apparaît.</p><ul class="ruled"><li>Cohésion : se rapprocher de ses voisins.</li><li>Alignement : voler dans la même direction.</li><li>Séparation : ne pas se percuter.</li><li>Une petite part de hasard pour garder du mouvement.</li></ul></section><section class="chapter"><h2>Performance</h2><ul class="ruled"><li>Grille de hachage spatiale pour ne chercher que les voisins proches.</li><li>Affichage de tous les agents avec un MultiMesh.</li></ul></section><section class="chapter"><h2>Formations</h2><p>La touche F lance un cycle : cercle, ligne, centre, puis dispersion.</p></section></div>
+  <aside><dl class="facts"><div><dt>Date</dt><dd>Décembre 2025</dd></div><div><dt>Moteur</dt><dd>Godot</dd></div><div><dt>Agents</dt><dd>2 000 par défaut</dd></div></dl></aside>
+</div>
+
+<nav class="pager" aria-label="Projets">
+  <a href="quoridor.html"><span>← Projet précédent</span><strong>Quoridor IA</strong></a>
+  <a class="next" href="algo-genetique.html"><span>Projet suivant →</span><strong>Arène génétique</strong></a>
+</nav>
+</article>
+</main>
+<footer id="contact">
+  <p class="hello">Un projet, une question, une offre ?</p>
+  <a class="mail" href="mailto:stevengrenier97410@gmail.com">stevengrenier97410<wbr>@gmail.com</a>
+  <nav aria-label="Navigation du site">
+    <a href="../index_fr.html">Accueil</a>
+    <a href="../index_fr.html#projects">Projets</a>
+    <a href="../stage_fr.html">Parcours</a>
+    <a class="link" href="https://github.com/SkyMind974" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    <a class="link" href="https://www.linkedin.com/in/steven-grenier-3a8963227/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+  </nav>
+</footer>
+</body>
+</html>

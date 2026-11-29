@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boid3D | Steven Grenier</title>
+<meta name="description" content="2,000 fireflies flocking in 3D, then moving into formation.">
+<meta property="og:title" content="Boid3D | Steven Grenier">
+<meta property="og:description" content="2,000 fireflies flocking in 3D, then moving into formation.">
+<meta property="og:image" content="https://skymind974.github.io/SkyFolio/media/boids.webp">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://skymind974.github.io/SkyFolio/projects/boid3d.html">
+<link rel="alternate" hreflang="en" href="https://skymind974.github.io/SkyFolio/projects/boid3d.html">
+<link rel="alternate" hreflang="fr" href="https://skymind974.github.io/SkyFolio/projets/boid3d.html">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<a class="mark" href="../index.html">Steven Grenier</a>
+<div class="dock">
+  <a class="switch lang-en" href="../projets/boid3d.html" hreflang="fr" lang="fr" aria-label="Passer en français" title="Passer en français">
+      <span class="knob"></span>
+      <span><img src="../media/flag-fr.png" alt="" width="24" height="16"></span>
+      <span><img src="../media/flag-en.png" alt="" width="24" height="16"></span>
+    </a>
+  <a class="menu-open" href="#contact" role="button" aria-controls="menu">Menu<span class="burger" aria-hidden="true"></span></a>
+</div>
+<dialog id="menu" aria-label="Site navigation">
+  <button type="button" class="menu-close">Close<span aria-hidden="true"> ✕</span></button>
+  <nav aria-label="Site navigation"><ul class="menu-links"><li style="--i:0"><a href="../index.html">Home</a></li><li style="--i:1"><a href="../index.html#projects">Projects</a></li><li style="--i:2"><a href="../stage_en.html">Background</a></li><li style="--i:3"><a href="../index.html#about">About</a></li><li style="--i:4"><a href="#contact">Contact</a></li></ul></nav>
+  <div class="menu-side">
+    <button type="button" class="theme" aria-pressed="false">Dark mode<span class="lever" aria-hidden="true"></span></button>
+    <a href="mailto:stevengrenier97410@gmail.com">stevengrenier97410@gmail.com</a>
+    <a class="link" href="https://github.com/SkyMind974" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    <a class="link" href="https://www.linkedin.com/in/steven-grenier-3a8963227/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+  </div>
+</dialog>
+<main id="main">
+<article style="--c:#1b1440">
+<header class="head">
+  <p class="crumb"><a href="../index.html#projects">← All projects</a><span aria-hidden="true">/</span><a href="../index.html#ia">AI and simulation</a></p>
+  <h1>Boid3D</h1>
+  <p class="lead">2,000 fireflies flocking in 3D, then moving into formation.</p>
+  <p class="stack"><strong>December 2025</strong> · Godot · GDScript · Simulation</p>
+  <p class="actions"><a class="btn" href="https://github.com/SkyMind974/Boid3D" target="_blank" rel="noopener">Code (GitHub) <span aria-hidden="true">↗</span></a></p>
+</header>
+<div class="media"><figure class="video wide"><a class="yt wide" href="https://youtu.be/N2tdTi9fh-o" target="_blank" rel="noopener" data-id="N2tdTi9fh-o" data-title="Boid3D">
+  <img src="../media/boids.webp" alt="" loading="lazy" decoding="async">
+  <span class="play"><span aria-hidden="true">▶ </span>Play video<span class="sr">: Boid3D</span></span>
+</a><figcaption>Video published on <time datetime="2025-12-30">30 December 2025</time></figcaption></figure></div>
+<div class="layout">
+  <div class="story"><section class="chapter"><h2>The idea</h2><p>Each agent follows simple rules, and group behaviour emerges.</p><ul class="ruled"><li>Cohesion: move towards neighbours.</li><li>Alignment: fly the same way.</li><li>Separation: avoid collisions.</li><li>A bit of randomness to keep things alive.</li></ul></section><section class="chapter"><h2>Performance</h2><ul class="ruled"><li>Spatial hash grid to search only nearby neighbours.</li><li>All agents drawn through a single MultiMesh.</li></ul></section><section class="chapter"><h2>Formations</h2><p>The F key starts a cycle: circle, line, centre, then scatter.</p></section></div>
+  <aside><dl class="facts"><div><dt>Date</dt><dd>December 2025</dd></div><div><dt>Engine</dt><dd>Godot</dd></div><div><dt>Agents</dt><dd>2,000 by default</dd></div></dl></aside>
+</div>
+
+<nav class="pager" aria-label="Projects">
+  <a href="quoridor.html"><span>← Previous project</span><strong>Quoridor IA</strong></a>
+  <a class="next" href="algo-genetique.html"><span>Next project →</span><strong>Genetic Arena</strong></a>
+</nav>
+</article>
+</main>
+<footer id="contact">
+  <p class="hello">A project, a question, an offer?</p>
+  <a class="mail" href="mailto:stevengrenier97410@gmail.com">stevengrenier97410<wbr>@gmail.com</a>
+  <nav aria-label="Site navigation">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="../stage_en.html">Background</a>
+    <a class="link" href="https://github.com/SkyMind974" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    <a class="link" href="https://www.linkedin.com/in/steven-grenier-3a8963227/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+  </nav>
+</footer>
+</body>
+</html>

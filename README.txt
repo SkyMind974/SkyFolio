@@ -1,38 +1,21 @@
 # SkyFolio
 
-Portfolio personnel de **Steven Grenier**  
-Étudiant en **Master Informatique – Game Development (Gamagora, Lyon 2)**.
+Portfolio de Steven Grenier, étudiant en Master 2 Informatique, jeux vidéo (Gamagora, Lyon 2).
 
-Site en ligne :  
-https://skymind974.github.io/SkyFolio/
+Site en ligne : https://skymind974.github.io/SkyFolio/
 
----
+## Modifier le site
 
-##  À propos
-Portfolio présentant mon parcours, mes compétences et mes projets en :
-- Game Development
-- Programmation gameplay & systèmes
-- IA / algorithmes
-- Développement logiciel
+Les textes et les projets sont dans `content.py` (français et anglais).
+Ne pas modifier les pages .html à la main : elles sont générées.
 
----
+    python build.py
 
-##  Projets
-- **Boid3D** – Simulation de flocking 3D  
-- **Quoridor IA** – Pathfinding (Dijkstra / A*) sous Godot  
-- **Lampadaire Horror** – Jeu d’horreur  
-- **MistyVR** – Projet VR sous Unreal Engine  
+La commande réécrit toutes les pages et signale les liens internes cassés.
+Images et vidéos : dossier `media/` (webp et mp4).
+Le style est dans `styles.css`, le peu de JavaScript dans `script.js`.
 
----
+## Documents
 
-## Stack
-- **Langages** : C, C++, C#, Python, JavaScript, PHP, SQL  
-- **Engines** : Godot, Unity, Unreal Engine  
-- **Outils** : Git, GitHub, HTML/CSS  
-
----
-
-##  Documents
-- CV FR / EN (dossier `CV`)
-- Lettre de recommandation Live Vendor (`recommendation`)
-
+- CV FR / EN : dossier `CV`
+- Lettre de recommandation Live Vendor : dossier `recommendation`
